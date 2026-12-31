@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="1280" height="500" alt="Untitled Design" src="https://github.com/user-attachments/assets/bd52eae4-16f5-46fd-b812-f49a991aff73" />
+  <img width="1280" height="400" alt="Untitled Design (1)" src="https://github.com/user-attachments/assets/1fa980fd-bff7-4a65-af5a-3fa59110f41d" />
 </p>
 
 ## Hi there 👋
