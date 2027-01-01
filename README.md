@@ -3,9 +3,3 @@
 </p>
 
 ### Hey, I'm Kunal >"<
-
-I'm a Data Analyst in training, based in India. I have also worked in creative design and development.
-
-I like finding answers in data and explaining them in plain language. Development taught me how software stores and moves data. Design taught me how to make information easy to read.
-
-I'm learning data analysis and looking for my first data analyst job or internship.
